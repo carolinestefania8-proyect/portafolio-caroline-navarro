@@ -1,0 +1,45 @@
+@media (max-width: 768px) {
+  .hud {
+    top: 1rem;
+    left: 1rem;
+  }
+  .hud-labels span:first-child {
+    font-size: 0.75rem;
+  }
+  .panel {
+    width: 280px;
+    height: 380px;
+    margin-top: -190px;
+    margin-left: -140px;
+  }
+  .panel-inner {
+    padding: 1.2rem;
+  }
+  .hint {
+    bottom: 1rem;
+    font-size: 0.65rem;
+  }
+  .fps-counter {
+    bottom: 1rem;
+    right: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .panel {
+    width: 240px;
+    height: 340px;
+    margin-top: -170px;
+    margin-left: -120px;
+  }
+  .titulo-panel {
+    font-size: 1.1rem;
+  }
+  .panel-text {
+    font-size: 0.75rem;
+    line-height: 1.4;
+  }
+  .mini-map, .bars {
+    height: 60px;
+  }
+}

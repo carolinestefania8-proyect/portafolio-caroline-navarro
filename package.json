@@ -1,0 +1,20 @@
+{
+  "name": "portafolio",
+  "version": "1.0.0",
+  "description": "Portafolio profesional 3D - Carolina Estefanía",
+  "author": "Carolina Estefanía <caroline.estefania8@gmail.com>",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 3000",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.165.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.1",
+    "vite": "^5.4.21"
+  }
+}

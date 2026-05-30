@@ -1,0 +1,31 @@
+# Dependencias
+node_modules/
+.npm
+
+# Build / Producción
+dist/
+dist-ssr/
+
+# Variables de entorno
+.env
+.env.local
+.env.development
+.env.production
+
+# VS Code
+.vscode/*
+!.vscode/settings.json
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+vite-debug.log*
+
+# Cache
+.cache/
+.vite/

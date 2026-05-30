@@ -1,0 +1,22 @@
+{
+  "name": "Caroline Navarro",
+  "role": "Ingeniera en Gestión Logística",
+  "description": "Especializada en Logística 4.0, automatización de procesos y optimización de cadenas de suministro mediante desarrollo de software a medida.",
+  "stats": [
+    {
+      "value": "95%",
+      "label": "Eficiencia Operativa",
+      "delay": 0.1
+    },
+    {
+      "value": "10k+",
+      "label": "Órdenes Automatizadas",
+      "delay": 0.2
+    },
+    {
+      "value": "40%",
+      "label": "Reducción de Tiempos",
+      "delay": 0.3
+    }
+  ]
+}

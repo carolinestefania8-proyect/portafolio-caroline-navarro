@@ -1,0 +1,8 @@
+{
+  "title": "Sobre Mí",
+  "paragraphs": [
+    "Soy Ingeniera en Gestión Logística apasionada por la convergencia de la tecnología y la cadena de suministro tradicional. Creo firmemente que la automatización y el análisis de datos son la clave para desbloquear eficiencias sin precedentes en las operaciones modernas.",
+    "A través de herramientas como Python y n8n, desarrollo flujos de trabajo automatizados y algoritmos de optimización que resuelven cuellos de botella del mundo real, desde la planificación de inventarios hasta el diseño de rutas de distribución."
+  ],
+  "image": "/images/about-me.jpg"
+}

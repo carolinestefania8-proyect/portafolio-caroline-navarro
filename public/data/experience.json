@@ -1,0 +1,23 @@
+{
+  "title": "Experiencia Profesional",
+  "items": [
+    {
+      "year": "2024 - Presente",
+      "title": "Ingeniera de Optimización y Automatización Logística",
+      "company": "Nexus Logistics Solutions",
+      "description": "Liderazgo en la implementación de flujos n8n para conectar e-commerce, ERP y WMS, y desarrollo de modelos analíticos en Python para optimización de inventarios."
+    },
+    {
+      "year": "2022 - 2024",
+      "title": "Analista de Distribución y Planificación",
+      "company": "Global Supply Co.",
+      "description": "Responsable de la planeación y ruteo de entregas a nivel nacional, logrando reducir un 12% en el gasto anual de combustible gracias a la automatización de rutas."
+    },
+    {
+      "year": "2020 - 2022",
+      "title": "Supervisora de Operaciones de Bodega",
+      "company": "TechStorage S.A.",
+      "description": "Supervisión directa de recepción, almacenamiento y despacho. Coordinación con proveedores de transporte y control de KPIs de bodega."
+    }
+  ]
+}

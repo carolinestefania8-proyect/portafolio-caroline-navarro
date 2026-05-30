@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Caroline Navarro | Logística Inteligente & Automatización</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <div class="aurora">
+    <div class="aurora-blob ab1"></div>
+    <div class="aurora-blob ab2"></div>
+    <div class="aurora-blob ab3"></div>
+    <div class="aurora-blob ab4"></div>
+  </div>
+
+  <div class="grid-overlay"></div>
+  <canvas id="c"></canvas>
+
+  <div class="cursor"></div>
+  <div class="cursor-ring"></div>
+
+  <nav>
+    <div class="brand">
+      <div class="bdot"></div>
+      <div>
+        <div class="bname">Caroline Navarro</div>
+        <div class="brole">Ing. Gestión Logística</div>
+      </div>
+    </div>
+    <div class="nav-links">
+      <a href="#" class="nav-item active" data-target="inicio">Inicio</a>
+      <a href="#" class="nav-item" data-target="sobremi">Sobre mí</a>
+      <a href="#" class="nav-item" data-target="proyectos">Proyectos</a>
+      <a href="#" class="nav-item" data-target="servicios">Servicios</a>
+    </div>
+  </nav>
+
+  <!-- CONTAINER DE SECCIONES -->
+  <main class="main-container">
+    
+    <!-- SECCIÓN 1: INICIO -->
+    <section id="section-inicio" class="section-view active">
+      <div class="text-block">
+        <h1 class="big-name">
+          <span class="l1">LOGÍSTICA</span>
+          <span class="l2">INTELIGENTE</span>
+        </h1>
+        <p class="subtitle">Diseñando el futuro de la logística con análisis, tecnología y visión operacional.</p>
+      </div>
+      <div class="figure-area">
+        <div class="orbit o1"></div>
+        <div class="orbit o2"></div>
+        <div class="orbit o3"></div>
+        <div class="ground-glow"></div>
+        <div class="robot-wrap">
+          <svg viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="bodyGrad" cx="35%" cy="30%">
+                <stop offset="0%" stop-color="#3a3a5c"/>
+                <stop offset="60%" stop-color="#1a1a2e"/>
+                <stop offset="100%" stop-color="#0d0d1a"/>
+              </radialGradient>
+              <radialGradient id="headGrad" cx="40%" cy="30%">
+                <stop offset="0%" stop-color="#4a4a6e"/>
+                <stop offset="70%" stop-color="#1e1e3a"/>
+                <stop offset="100%" stop-color="#0a0a18"/>
+              </radialGradient>
+              <radialGradient id="visorGrad" cx="30%" cy="30%">
+                <stop offset="0%" stop-color="rgba(192,68,240,0.9)"/>
+                <stop offset="50%" stop-color="rgba(0,229,255,0.6)"/>
+                <stop offset="100%" stop-color="rgba(0,229,255,0.2)"/>
+              </radialGradient>
+              <filter id="glow">
+                <feGaussianBlur stdDeviation="3" result="blur"/>
+                <feMerge>
+                  <feMergeNode in="blur"/>
+                  <feMergeNode in="SourceGraphic"/>
+                </feMerge>
+              </filter>
+              <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#c044f0"/><stop offset="100%" stop-color="#00e5ff"/></linearGradient>
+            </defs>
+            <rect x="88" y="82" width="24" height="16" rx="4" fill="url(#bodyGrad)" stroke="rgba(192,68,240,0.3)" stroke-width="0.5"/>
+            <ellipse cx="100" cy="62" rx="36" ry="40" fill="url(#headGrad)" stroke="rgba(192,68,240,0.4)" stroke-width="0.8"/>
+            <ellipse cx="85" cy="48" rx="12" ry="8" fill="rgba(255,255,255,0.07)" transform="rotate(-20,85,48)"/>
+            <ellipse cx="100" cy="60" rx="24" ry="14" fill="url(#visorGrad)" opacity="0.9"/>
+            <ellipse cx="100" cy="60" rx="24" ry="14" fill="none" stroke="rgba(0,229,255,0.6)" stroke-width="1"/>
+            <ellipse cx="100" cy="60" rx="18" ry="9" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="0.5"/>
+            <line x1="80" y1="60" x2="120" y2="60" stroke="rgba(0,229,255,0.5)" stroke-width="1">
+              <animate attributeName="y1" values="53;67;53" dur="2s" repeatCount="indefinite"/>
+              <animate attributeName="y2" values="53;67;53" dur="2s" repeatCount="indefinite"/>
+            </line>
+            <line x1="100" y1="22" x2="100" y2="34" stroke="rgba(192,68,240,0.5)" stroke-width="1.5"/>
+            <circle cx="100" cy="20" r="4" fill="var(--mg)" filter="url(#glow)">
+              <animate attributeName="opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite"/>
+            </circle>
+            <rect x="62" y="98" width="76" height="80" rx="16" fill="url(#bodyGrad)" stroke="rgba(192,68,240,0.3)" stroke-width="0.8"/>
+            <line x1="75" y1="115" x2="125" y2="115" stroke="url(#lineGrad)" stroke-width="0.8" opacity="0.6"/>
+            <line x1="75" y1="125" x2="125" y2="125" stroke="url(#lineGrad)" stroke-width="0.5" opacity="0.3"/>
+            <circle cx="100" cy="145" r="12" fill="rgba(0,20,30,0.8)" stroke="rgba(0,229,255,0.5)" stroke-width="1"/>
+            <circle cx="100" cy="145" r="7" fill="rgba(0,229,255,0.2)">
+              <animate attributeName="r" values="7;9;7" dur="2s" repeatCount="indefinite"/>
+              <animate attributeName="opacity" values="1;0.6;1" dur="2s" repeatCount="indefinite"/>
+            </circle>
+            <circle cx="100" cy="145" r="3" fill="var(--cy)" filter="url(#glow)"/>
+            <rect x="28" y="98" width="28" height="14" rx="7" fill="url(#bodyGrad)" stroke="rgba(192,68,240,0.3)" stroke-width="0.7" transform="rotate(-30,42,105)"/>
+            <ellipse cx="22" cy="88" rx="14" ry="18" fill="url(#bodyGrad)" stroke="rgba(192,68,240,0.3)" stroke-width="0.7" transform="rotate(-15,22,88)"/>
+            <circle cx="16" cy="74" r="10" fill="url(#headGrad)" stroke="rgba(0,229,255,0.3)" stroke-width="0.7"/>
+            <rect x="144" y="98" width="28" height="14" rx="7" fill="url(#bodyGrad)" stroke="rgba(192,68,240,0.3)" stroke-width="0.7" transform="rotate(30,158,105)"/>
+            <ellipse cx="178" cy="88" rx="14" ry="18" fill="url(#bodyGrad)" stroke="rgba(192,68,240,0.3)" stroke-width="0.7" transform="rotate(15,178,88)"/>
+            <circle cx="184" cy="74" r="10" fill="url(#headGrad)" stroke="rgba(0,229,255,0.3)" stroke-width="0.7"/>
+            <rect x="72" y="175" width="56" height="14" rx="7" fill="url(#headGrad)" stroke="rgba(192,68,240,0.25)" stroke-width="0.7"/>
+            <rect x="68" y="186" width="28" height="52" rx="10" fill="url(#bodyGrad)" stroke="rgba(192,68,240,0.25)" stroke-width="0.7"/>
+            <ellipse cx="82" cy="242" rx="18" ry="8" fill="url(#headGrad)" stroke="rgba(192,68,240,0.3)" stroke-width="0.7"/>
+            <rect x="104" y="186" width="28" height="52" rx="10" fill="url(#bodyGrad)" stroke="rgba(192,68,240,0.25)" stroke-width="0.7"/>
+            <ellipse cx="118" cy="242" rx="18" ry="8" fill="url(#headGrad)" stroke="rgba(192,68,240,0.3)" stroke-width="0.7"/>
+            <circle cx="82" cy="210" r="5" fill="rgba(192,68,240,0.3)" stroke="rgba(192,68,240,0.5)" stroke-width="0.8"/>
+            <circle cx="118" cy="210" r="5" fill="rgba(192,68,240,0.3)" stroke="rgba(192,68,240,0.5)" stroke-width="0.8"/>
+            <circle cx="62" cy="104" r="7" fill="url(#headGrad)" stroke="rgba(192,68,240,0.4)" stroke-width="0.8"/>
+            <circle cx="138" cy="104" r="7" fill="url(#headGrad)" stroke="rgba(192,68,240,0.4)" stroke-width="0.8"/>
+            <circle cx="68" cy="135" r="3" fill="var(--mg)" opacity="0.7">
+              <animate attributeName="opacity" values="0.7;0.2;0.7" dur="1.8s" repeatCount="indefinite"/>
+            </circle>
+            <circle cx="132" cy="135" r="3" fill="var(--cy)" opacity="0.7">
+              <animate attributeName="opacity" values="0.7;0.2;0.7" dur="2.2s" repeatCount="indefinite"/>
+            </circle>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 2: SOBRE MÍ -->
+    <section id="section-sobremi" class="section-view sobremi-view">
+      <div class="sobremi-page">
+
+        <!-- INTRO BAND -->
+        <div class="intro-band">
+          <div class="intro-left reveal-left">
+            <div class="intro-eyebrow">Sobre mí</div>
+            <div class="intro-name">Caroline<br>Navarro</div>
+            <div class="intro-subrole">Ingeniería en Gestión Logística</div>
+            <div class="intro-quote">
+              <p>Mi enfoque está en transformar datos, procesos y tecnología en decisiones logísticas más eficientes, sostenibles y estratégicas.</p>
+            </div>
+          </div>
+          <div class="intro-right reveal-right">
+            <p class="intro-desc">Perfil orientado a la mejora continua, análisis operacional y gestión de procesos logísticos. Integro datos, herramientas digitales y visión estratégica para comprender operaciones, detectar oportunidades de mejora y apoyar la toma de decisiones.</p>
+          </div>
+        </div>
+
+        <!-- TRAYECTORIA -->
+        <div class="section-label reveal">Trayectoria Académica y Formación</div>
+        <div class="htimeline reveal">
+          <div class="ht-item">
+            <div class="ht-corner"></div>
+            <div class="ht-num">01</div>
+            <div class="ht-date">Presente</div>
+            <div class="ht-title">Ingeniería en Gestión Logística</div>
+            <div class="ht-text">Formación enfocada en supply chain, operaciones, control de procesos y tecnología aplicada a la logística.</div>
+          </div>
+          <div class="ht-item">
+            <div class="ht-corner"></div>
+            <div class="ht-num">02</div>
+            <div class="ht-date">Formación Complementaria</div>
+            <div class="ht-title">Logística 4.0 & Análisis de Datos</div>
+            <div class="ht-text">Aprendizaje en dashboards, indicadores, automatización y toma de decisiones basada en datos.</div>
+          </div>
+          <div class="ht-item">
+            <div class="ht-corner"></div>
+            <div class="ht-num">03</div>
+            <div class="ht-date">Proyección Profesional</div>
+            <div class="ht-title">Analista Supply Chain</div>
+            <div class="ht-text">Enfoque en planificación, eficiencia operacional, control de gestión y mejora continua.</div>
+          </div>
+        </div>
+
+        <!-- PILARES -->
+        <div class="section-label reveal">Mis Pilares de Trabajo</div>
+        <div class="pillars-row reveal">
+          <div class="pillar">
+            <div class="pillar-num">01 —</div>
+            <div class="pillar-icon">📊</div>
+            <div class="pillar-title">Decisiones basadas en datos</div>
+            <div class="pillar-text">Análisis de KPIs, métricas e indicadores para evaluar el desempeño operacional.</div>
+          </div>
+          <div class="pillar">
+            <div class="pillar-num">02 —</div>
+            <div class="pillar-icon">⚙️</div>
+            <div class="pillar-title">Optimización de procesos</div>
+            <div class="pillar-text">Identificación de brechas, cuellos de botella y oportunidades de mejora en flujos logísticos.</div>
+          </div>
+          <div class="pillar">
+            <div class="pillar-num">03 —</div>
+            <div class="pillar-icon">🤖</div>
+            <div class="pillar-title">Automatización operacional</div>
+            <div class="pillar-text">Uso de herramientas digitales para reducir tareas manuales y mejorar el control.</div>
+          </div>
+          <div class="pillar">
+            <div class="pillar-num">04 —</div>
+            <div class="pillar-icon">🎯</div>
+            <div class="pillar-title">Visión estratégica</div>
+            <div class="pillar-text">Conexión entre operación, costos, servicio y sostenibilidad para una gestión logística integral.</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECCIÓN 3: PROYECTOS -->
+    <section id="section-proyectos" class="section-view">
+      <div class="text-block">
+        <h2 class="section-title">MIS PROYECTOS</h2>
+        
+        <div class="projects-mini-list">
+          <div class="proj-mini-item">
+            <strong>Optimizador Python</strong>
+            <span>Algoritmo de rutas y cálculo de Stock de Seguridad.</span>
+          </div>
+          <div class="proj-mini-item">
+            <strong>Workflow n8n</strong>
+            <span>Automatización integral de Órdenes de Compra.</span>
+          </div>
+          <div class="proj-mini-item">
+            <strong>Control ROI Logístico</strong>
+            <span>Dashboard analítico cruzando costos de almacenaje.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 4: SERVICIOS -->
+    <section id="section-servicios" class="section-view">
+      <div class="text-block">
+        <h2 class="section-title">SERVICIOS</h2>
+        
+        <ul class="services-list">
+          <li>
+            <i class="service-icon">⚡</i>
+            <div>
+              <strong>Automatización de Datos</strong>
+              <span>Conexión de ERPs, WMS y correos con n8n.</span>
+            </div>
+          </li>
+          <li>
+            <i class="service-icon">📊</i>
+            <div>
+              <strong>Control de Inventarios</strong>
+              <span>Modelos predictivos y optimización de stock.</span>
+            </div>
+          </li>
+          <li>
+            <i class="service-icon">🎯</i>
+            <div>
+              <strong>Consultoría Logística</strong>
+              <span>Análisis de procesos e implementación de software.</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <div class="scroll-hint">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

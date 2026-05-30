@@ -1,0 +1,32 @@
+{
+  "title": "Proyectos Clave",
+  "items": [
+    {
+      "id": "optimizador-python",
+      "title": "Optimizador Python",
+      "description": "Algoritmo de optimización de rutas y cálculo automático de Stock de Seguridad para reducción de costos operativos.",
+      "image": "/images/project-1.jpg",
+      "tags": ["Python", "Pandas", "Scipy", "OpenRouteService"],
+      "metrics": ["-15% Costos de Transporte", "99.2% Nivel de Servicio"],
+      "link": "https://github.com/caroline/optimizador"
+    },
+    {
+      "id": "workflow-n8n",
+      "title": "Workflow n8n",
+      "description": "Automatización integral de Órdenes de Compra entrantes conectando e-mail, bases de datos y alertas de picking.",
+      "image": "/images/project-2.jpg",
+      "tags": ["n8n", "Node-RED", "Webhooks", "PostgreSQL"],
+      "metrics": ["Cero errores manuales", "Procesamiento en < 1 min"],
+      "link": "https://github.com/caroline/workflow-n8n"
+    },
+    {
+      "id": "control-roi-logistico",
+      "title": "Control ROI Logístico",
+      "description": "Dashboard analítico cruzando costos de almacenamiento contra ventanas de venta para proyecciones financieras.",
+      "image": "/images/project-3.jpg",
+      "tags": ["PowerBI", "SQL", "Excel Avanzado", "Tableau"],
+      "metrics": ["+8% Margen Bruto", "100% Visibilidad Costo Unitario"],
+      "link": "https://github.com/caroline/dashboard-roi"
+    }
+  ]
+}
