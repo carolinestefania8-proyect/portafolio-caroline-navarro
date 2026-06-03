@@ -1,22 +1,37 @@
-import { defineConfig } from 'vite'
-import path from 'path'
+import { defineConfig } from 'vite';
+import { fileURLToPath, URL } from 'node:url';
 
 export default defineConfig({
   server: {
     port: 3000,
-    open: true
+    open: true,
+    strictPort: true
   },
-  build: {
-    outDir: 'dist',
-    assetsDir: 'assets'
+
+  preview: {
+    port: 3000,
+    open: true,
+    strictPort: true
   },
+
   publicDir: 'public',
+
   resolve: {
     alias: {
-      '@components': path.resolve(__dirname, './src/components'),
-      '@utils': path.resolve(__dirname, './src/utils'),
-      '@styles': path.resolve(__dirname, './src/styles'),
-      '@': path.resolve(__dirname, './src')
+      '@': fileURLToPath(new URL('./src', import.meta.url)),
+      '@components': fileURLToPath(new URL('./src/components', import.meta.url)),
+      '@styles': fileURLToPath(new URL('./src/styles', import.meta.url)),
+      '@utils': fileURLToPath(new URL('./src/utils', import.meta.url)),
+      '@assets': fileURLToPath(new URL('./src/assets', import.meta.url)),
+      '@data': fileURLToPath(new URL('./public/data', import.meta.url))
     }
+  },
+
+  build: {
+    outDir: 'dist',
+    assetsDir: 'assets',
+    emptyOutDir: true,
+    minify: 'esbuild',
+    sourcemap: false
   }
-})
+});

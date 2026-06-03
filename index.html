@@ -4,10 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Caroline Navarro | Logística Inteligente & Automatización</title>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,600&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/src/style.css" />
 </head>
 <body>
+  <div id="cdot"></div>
+  <div id="cring"></div>
   <div class="aurora">
     <div class="aurora-blob ab1"></div>
     <div class="aurora-blob ab2"></div>
@@ -50,6 +53,7 @@
         <p class="subtitle">Diseñando el futuro de la logística con análisis, tecnología y visión operacional.</p>
       </div>
       <div class="figure-area">
+        <canvas id="hero-canvas"></canvas>
         <div class="orbit o1"></div>
         <div class="orbit o2"></div>
         <div class="orbit o3"></div>
@@ -208,24 +212,85 @@
     </section>
 
     <!-- SECCIÓN 3: PROYECTOS -->
-    <section id="section-proyectos" class="section-view">
-      <div class="text-block">
-        <h2 class="section-title">MIS PROYECTOS</h2>
-        
-        <div class="projects-mini-list">
-          <div class="proj-mini-item">
-            <strong>Optimizador Python</strong>
-            <span>Algoritmo de rutas y cálculo de Stock de Seguridad.</span>
-          </div>
-          <div class="proj-mini-item">
-            <strong>Workflow n8n</strong>
-            <span>Automatización integral de Órdenes de Compra.</span>
-          </div>
-          <div class="proj-mini-item">
-            <strong>Control ROI Logístico</strong>
-            <span>Dashboard analítico cruzando costos de almacenaje.</span>
-          </div>
+    <section id="section-proyectos" class="section-view proyectos-view">
+      <div class="proyectos-page">
+
+        <!-- HEADER -->
+        <div class="proyectos-header reveal-project">
+          <div class="proyectos-eyebrow">MIS PROYECTOS</div>
+          <h2 class="proyectos-title">Proyectos enfocados en mejorar procesos, optimizar operaciones y apoyar decisiones estratégicas.</h2>
+          <p class="proyectos-subtitle">Cada solución combina ingeniería logística, automatización y análisis de datos para generar valor real en operaciones.</p>
         </div>
+
+        <!-- SEPARADOR -->
+        <div class="section-label reveal-project">PORTAFOLIO DE TRABAJO</div>
+
+        <!-- GRID DE PROYECTOS -->
+        <div class="proyectos-grid">
+
+          <!-- PROYECTO 01 -->
+          <article class="proyecto-card reveal-project">
+            <div class="proyecto-card-top">
+              <span class="proyecto-num">01</span>
+              <span class="proyecto-estado completado">COMPLETADO</span>
+            </div>
+            <h3 class="proyecto-card-title">Sistema de Automatización Financiera</h3>
+            <div class="proyecto-card-tech">n8n + Metabase + MinIO + Google Sheets</div>
+            <p class="proyecto-card-desc">Automatización integral que captura facturas desde correo, registra información en planillas y genera dashboards para el control financiero mensual.</p>
+            <div class="proyecto-card-tags">
+              <span>N8N</span><span>METABASE</span><span>MINIO</span><span>GOOGLE SHEETS</span><span>AUTOMATIZACIÓN</span>
+            </div>
+            <div class="proyecto-card-impacto">
+              <div class="impacto-label">IMPACTO OPERACIONAL</div>
+              <div class="impacto-texto">Menos trabajo manual, mayor trazabilidad de documentos y mejor control del cierre financiero.</div>
+            </div>
+          </article>
+
+          <!-- PROYECTO 02 -->
+          <article class="proyecto-card reveal-project">
+            <div class="proyecto-card-top">
+              <span class="proyecto-num">02</span>
+              <span class="proyecto-estado completado">COMPLETADO</span>
+            </div>
+            <h3 class="proyecto-card-title">Análisis Financiero Empresarial</h3>
+            <div class="proyecto-card-tech">Python + Pandas + KPIs</div>
+            <p class="proyecto-card-desc">Análisis de datos financieros de empresas reales para detectar patrones, KPIs críticos y oportunidades de mejora operacional.</p>
+            <div class="proyecto-card-tags">
+              <span>PYTHON</span><span>PANDAS</span><span>ANÁLISIS DE DATOS</span><span>KPIS</span><span>VISUALIZACIÓN</span>
+            </div>
+            <div class="proyecto-card-impacto">
+              <div class="impacto-label">IMPACTO ANALÍTICO</div>
+              <div class="impacto-texto">Diagnóstico financiero profundo, detección de cuellos de botella y recomendaciones accionables.</div>
+            </div>
+          </article>
+
+          <!-- PROYECTO 03 -->
+          <article class="proyecto-card reveal-project">
+            <div class="proyecto-card-top">
+              <span class="proyecto-num">03</span>
+              <span class="proyecto-estado desarrollo">EN DESARROLLO</span>
+            </div>
+            <h3 class="proyecto-card-title">Aplicación Financiera para Decisiones Gerenciales</h3>
+            <div class="proyecto-card-tech">Dashboard Web + Control de Gestión</div>
+            <p class="proyecto-card-desc">Aplicación web que permite visualizar métricas clave del negocio y apoyar decisiones gerenciales basadas en datos en tiempo real.</p>
+            <div class="proyecto-card-tags">
+              <span>DESARROLLO WEB</span><span>FINANZAS</span><span>DASHBOARD</span><span>UX/UI</span>
+            </div>
+            <div class="proyecto-card-impacto">
+              <div class="impacto-label">PROPUESTA DE VALOR</div>
+              <div class="impacto-texto">Control financiero en tiempo real, interfaz simple y decisiones más rápidas y precisas.</div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- CTA FINAL -->
+        <div class="proyectos-cta reveal-project">
+          <h3 class="proyectos-cta-title">Nuevos proyectos en camino</h3>
+          <p class="proyectos-cta-texto">Sigo desarrollando soluciones que combinan logística, automatización y análisis de datos para transformar operaciones y generar valor.</p>
+          <a href="#" class="proyectos-cta-btn" data-target="contacto">CONTACTAR</a>
+        </div>
+
       </div>
     </section>
 
@@ -267,6 +332,9 @@
     <span>Scroll</span>
   </div>
 
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
   <script type="module" src="/src/main.js"></script>
 </body>
 </html>

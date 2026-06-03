@@ -1,20 +1,35 @@
 :root {
-  --fuente-titulos: 'Syne', sans-serif;
-  --fuente-cuerpo: 'Syne', sans-serif;
+  --fuente-titulos: 'Cormorant Garamond', serif;
+  --fuente-cuerpo: 'DM Sans', sans-serif;
   --fuente-mono: 'DM Mono', monospace;
-  --color-fondo: #03020d;
-  --color-texto-principal: #ffffff;
-  --color-texto-secundario: rgba(255, 255, 255, 0.65);
-  --color-primario: #c044f0; /* Magenta */
-  --color-primario-rgb: 192, 68, 240;
-  --color-cyan: #00e5ff;
-  --color-cyan-rgb: 0, 229, 255;
-  --color-green: #00ff88;
-  --color-green-rgb: 0, 255, 136;
+  --obsidian:  #080809;
+  --ob2:       #0E0E11;
+  --ob3:       #161619;
+  --ob4:       #1E1E22;
+  --gold:      #C9A84C;
+  --gold2:     #E8C96A;
+  --gold3:     #F5DFA0;
+  --gold-dim:  #6B5A2A;
+  --ivory:     #F0EBE0;
+  --ivory-dim: #8A8478;
+  --success:   #4CFF9A;
+  --danger:    #FF4C4C;
+  --warning:   #FFB84C;
+  --border:    rgba(201,168,76,0.1);
+  --border2:   rgba(201,168,76,0.2);
   --transicion-suave: all 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
   
-  /* Demo specific color vars */
-  --mg: #c044f0;
-  --cy: #00e5ff;
-  --gn: #00ff88;
+  /* Legacy aliases — keep for backward compat */
+  --color-fondo: #080809;
+  --color-texto-principal: #F0EBE0;
+  --color-texto-secundario: rgba(240,235,224,0.5);
+  --color-primario: #C9A84C;
+  --color-primario-rgb: 201, 168, 76;
+  --color-cyan: #E8C96A;
+  --color-cyan-rgb: 232, 201, 106;
+  --color-green: #4CFF9A;
+  --color-green-rgb: 76, 255, 154;
+  --mg: #C9A84C;
+  --cy: #E8C96A;
+  --gn: #4CFF9A;
 }

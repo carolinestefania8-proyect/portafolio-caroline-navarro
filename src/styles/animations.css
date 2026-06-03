@@ -25,10 +25,10 @@
 
 @keyframes glow {
   0%, 100% {
-    box-shadow: 0 0 15px rgba(var(--color-primario-rgb), 0.15);
+    box-shadow: 0 0 15px rgba(201, 168, 76, 0.15);
   }
   50% {
-    box-shadow: 0 0 25px rgba(var(--color-primario-rgb), 0.35);
+    box-shadow: 0 0 25px rgba(201, 168, 76, 0.3);
   }
 }
 
